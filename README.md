@@ -1,4 +1,4 @@
-# ATmega328P Tone Generator & LED Controller (`EE.ELE.250`)
+# ATmega328P Tone Generator & LED Controller
 
 Final project for **EE.ELE.250 (Microcontrollers)** at Tampere University, covering schematic capture, PCB layout, and bare-metal C firmware for an **ATmega328P** system that generates variable-frequency sound (50–1000 Hz) and controls a breathing LED.
 
