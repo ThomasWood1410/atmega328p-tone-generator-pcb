@@ -1,8 +1,4 @@
 /*
- * EE.ELE.250 Microcontrollers Project 2026
- * File: main.c
- * Matches schematic: EE_ELE_250_Project_Schematic
- *
  * Pins:
  *   PD2 (INT0)  ON/OFF pushbutton (U1), active LOW, toggles ON/OFF
  *   PD3 (OC2B)  LED D3, PWM breathing
