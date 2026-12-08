@@ -1,0 +1,25 @@
+# Proteus 8 backup and temporary files
+*.BAK
+*.bak
+*.TMP
+*.tmp
+*.DBK
+*.~$*
+
+# Compiled binaries and build artifacts (adjust to your toolchain)
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.d
+*.a
+build/
+Debug/
+Release/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
